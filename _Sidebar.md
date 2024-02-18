@@ -1,4 +1,4 @@
-# 면접 예상 질문
+# 📍 면접 예상 질문
 
 - <details>
   <summary>Week 1</summary>
@@ -42,7 +42,7 @@
   
   </details>
 
-# 이야기하고 싶은 것
+# 👬 이야기하고 싶은 것
 
 - <details>
   <summary>Week 1</summary>
@@ -86,7 +86,7 @@
   
   </details>
 
-# 개념 추가 정리
+# ✍🏻 개념 추가 정리
 
 - <details>
   <summary>Week 1</summary>
