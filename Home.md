@@ -1,6 +1,6 @@
 # **모던 자바스크립트 Deep Dive 스터디**
 
----
+![image](https://github.com/KingJiwon/js_deep_dive/assets/102431281/7389e596-ba8a-401b-a792-449f93c96069)
 
 ## 👬 멤버
 
