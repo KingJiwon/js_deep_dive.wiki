@@ -15,6 +15,7 @@
 
 - <details>
   <summary>Week 2</summary>
+  
   - [ch07](https://github.com/KingJiwon/js_deep_dive/wiki/%F0%9F%93%8D-%EB%A9%B4%EC%A0%91-%EC%98%88%EC%83%81-%EC%A7%88%EB%AC%B8#%EF%B8%8F-ch07)
   - [ch08](https://github.com/KingJiwon/js_deep_dive/wiki/%F0%9F%93%8D-%EB%A9%B4%EC%A0%91-%EC%98%88%EC%83%81-%EC%A7%88%EB%AC%B8#%EF%B8%8F-ch08)
   - [ch09](https://github.com/KingJiwon/js_deep_dive/wiki/%F0%9F%93%8D-%EB%A9%B4%EC%A0%91-%EC%98%88%EC%83%81-%EC%A7%88%EB%AC%B8#%EF%B8%8F-ch09)
@@ -58,6 +59,7 @@
 
 - <details>
   <summary>Week 2</summary>
+
   - [ch07](https://github.com/KingJiwon/js_deep_dive/wiki/%F0%9F%91%AC-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EA%B2%83#%EF%B8%8F-ch07)
   - [ch08](https://github.com/KingJiwon/js_deep_dive/wiki/%F0%9F%91%AC-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EA%B2%83#%EF%B8%8F-ch08)
   - [ch09](https://github.com/KingJiwon/js_deep_dive/wiki/%F0%9F%91%AC-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EA%B2%83#%EF%B8%8F-ch09)
