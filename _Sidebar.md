@@ -88,44 +88,20 @@
 
 # ✍🏻 개념 추가 정리
 
-- <details>
-  <summary>Week 1</summary>
-  
-  - ch01
-  - ch02
-  - ch03
-  - ch04
-  - ch05
-  - ch06
-  - ch07
-  
-  </details>
+- [[2장] 렌더링 시의 blink 이슈와 CSR, SSR](https://github.com/KingJiwon/js_deep_dive/issues/5)
 
-- <details>
-  <summary>Week 2</summary>
-  
-  - ch08
-  - ch09
-  - ch10
-  - ch11
-  - ch12
-  
-  </details>
+- [[5장] 콘솔창에 var foo = x = 100 입력시 undefined 출력되는 이유](https://github.com/KingJiwon/js_deep_dive/issues/4)
 
-- <details>
-  <summary>Week 3</summary>
-  
-  - ch13
-  - ch14
-  - ch15
-  
-  </details>
+- [[7장] 리액트의 얕은 비교: useEffect와 렌더링의 연관성](https://github.com/KingJiwon/js_deep_dive/issues/16)
 
-- <details>
-  <summary>Week 4</summary>
-  
-  - ch16
-  - ch17
-  - ch18
-  
-  </details>
+- [[8장] 조건식과 조건문에 따른 표현식 여부](https://github.com/KingJiwon/js_deep_dive/issues/10)
+
+- [[11장] 유사배열객체와 배열의 차이점](https://github.com/KingJiwon/js_deep_dive/issues/11)
+
+- [[11장] 자바스크립트에서 객체 복제 방법(깊은 복사, 얕은 복사)](https://github.com/KingJiwon/js_deep_dive/issues/13)
+
+- [[12장] 카피-온-라이트와 방어적 복사](https://github.com/KingJiwon/js_deep_dive/issues/20)
+
+- [[13강] String.prototype.matchAll 의 반환 값과 유사 배열 객체에 관하여](https://github.com/KingJiwon/js_deep_dive/issues/21)
+
+- [[15장] 변수 호이스팅과 스코프: var, let, const의 비교](https://github.com/KingJiwon/js_deep_dive/issues/12)
